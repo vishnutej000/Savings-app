@@ -291,7 +291,7 @@ export default function App() {
 
   return (
     <SafeAreaView style={root.safe}>
-      <StatusBar style="light" backgroundColor={C.teal} />
+      <StatusBar style="light" />
 
       {/* Page header */}
       <View style={root.header}>
